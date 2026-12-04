@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    *{box-sizing:border-box}
+    body{font-family:Arial,sans-serif;margin:0;background:#f4f6fb}
+    nav{background:#1a3c8c;padding:12px 24px;display:flex;gap:20px}
+    nav a{color:#fff;text-decoration:none;font-weight:bold}
+    nav a:hover{text-decoration:underline}
+    .container{max-width:900px;margin:20px auto;padding:0 16px}
+    section{background:#fff;padding:18px;margin-bottom:16px;border-radius:8px;box-shadow:0 1px 4px #0002}
+    .btn{background:#1a3c8c;color:#fff;border:0;padding:9px 18px;border-radius:5px;cursor:pointer}
+    .btn:hover{background:#2c58c4}
+    input,textarea{width:100%;padding:8px;margin:6px 0 10px}
+    .msg{background:#d9f5e2;border-left:5px solid #2a9d4b;padding:10px;display:none}
+  </style>
+</head>
+<body>
+  <nav><a href="#home">Home</a><a href="#courses">Courses</a><a href="#results">Results</a><a href="#feedback">Feedback</a></nav>
+  <div class="container">
+    <section id="home"><h2>Welcome, Student</h2><p>Access courses, results and give feedback from one place.</p>
+      <button class="btn">View Timetable</button></section>
+    <section id="feedback"><h2>Feedback</h2>
+      <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block'">
+        <label for="f">Your feedback</label>
+        <textarea id="f" rows="3">The portal is easy to use.</textarea>
+        <button class="btn" type="submit">Submit</button>
+      </form>
+      <p class="msg" id="ok">Thank you! Your feedback was submitted successfully.</p></section>
+  </div>
+</body>
+</html>

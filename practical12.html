@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - Selectors</title>
+  <style>
+    body{font-family:Arial,sans-serif;color:#333;margin:24px}          /* inheritance: color flows down */
+    p{color:blue}                                                       /* element selector  */
+    .skill{color:green}                                                 /* class selector    */
+    #name{color:red;font-size:28px}                                     /* ID selector       */
+    a[target]{color:purple;font-weight:bold}                            /* attribute selector*/
+    div.card p.skill{background:#ffeb99}                                /* combined selector */
+    p.skill{color:orange}                                               /* specificity: wins over p */
+    div p{border-left:4px solid #999;padding-left:8px}                  /* descendant        */
+    .card{border:1px solid #888;padding:14px;width:420px}
+  </style>
+</head>
+<body>
+  <h1 id="name">Samridh Gupta</h1>
+  <div class="card">
+    <p>Element selector: this paragraph is blue.</p>
+    <p class="skill">Class + element selector (p.skill): orange.</p>
+    <p class="skill" id="top" style="color:teal">Inline style beats everything: teal.</p>
+    <span>Inherited text colour from body (#333).</span>
+    <p><a href="https://example.com" target="_blank">Attribute selector link</a></p>
+  </div>
+</body>
+</html>

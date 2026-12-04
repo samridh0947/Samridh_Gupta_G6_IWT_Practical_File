@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Menu - Flexbox</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:0;background:#fff8ee}
+    header{background:#c0392b;color:#fff;padding:14px 24px;display:flex;justify-content:space-between;align-items:center}
+    .menu{display:flex;flex-direction:row;flex-wrap:wrap;gap:16px;padding:20px;justify-content:center}
+    .item{flex:1 1 200px;max-width:260px;background:#fff;border-radius:10px;padding:14px;box-shadow:0 2px 8px #0003;text-align:center}
+    .item .pic{height:90px;border-radius:8px;margin-bottom:10px;display:flex;align-items:center;justify-content:center;font-size:42px}
+    .item h3{margin:6px 0}
+    .price{color:#c0392b;font-weight:bold}
+  </style>
+</head>
+<body>
+  <header><h2>Campus Cafe</h2><span>Open: 8 AM - 8 PM</span></header>
+  <div class="menu">
+    <div class="item"><div class="pic" style="background:#ffd9a0">&#127829;</div><h3>Pizza</h3><p class="price">Rs. 199</p></div>
+    <div class="item"><div class="pic" style="background:#ffc9c9">&#127828;</div><h3>Burger</h3><p class="price">Rs. 99</p></div>
+    <div class="item"><div class="pic" style="background:#d5f5c9">&#127837;</div><h3>Noodles</h3><p class="price">Rs. 120</p></div>
+    <div class="item"><div class="pic" style="background:#cfe5ff">&#129380;</div><h3>Cold Drink</h3><p class="price">Rs. 40</p></div>
+    <div class="item"><div class="pic" style="background:#f4d2ff">&#127846;</div><h3>Ice Cream</h3><p class="price">Rs. 60</p></div>
+  </div>
+</body>
+</html>

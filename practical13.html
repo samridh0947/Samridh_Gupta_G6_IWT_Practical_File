@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Card Layout</title>
+  <style>
+    *{box-sizing:border-box}
+    body{font-family:Arial,sans-serif;background:#e9edf5;margin:0;padding:30px;display:flex;gap:24px;flex-wrap:wrap}
+    .card{width:280px;height:300px;margin:10px;padding:18px;border:2px solid #1a3c8c;
+          border-radius:12px;background:#fff;box-shadow:0 4px 10px #0003}
+    .card h3{margin:0 0 8px;color:#1a3c8c}
+    .card p{margin:0 0 14px;color:#444}
+    .card .price{background:#1a3c8c;color:#fff;padding:8px;text-align:center;border-radius:6px}
+    .content-box{box-sizing:content-box;width:280px;height:300px}   /* for comparison */
+  </style>
+</head>
+<body>
+  <div class="card"><h3>Web Design</h3><p>Learn HTML5 and CSS3 from scratch with practicals.</p><div class="price">Rs. 999</div></div>
+  <div class="card"><h3>Bootstrap</h3><p>Build responsive pages quickly using grid and components.</p><div class="price">Rs. 1499</div></div>
+  <div class="card content-box"><h3>content-box</h3><p>Same width/height but padding + border are ADDED, so this card is larger.</p></div>
+</body>
+</html>

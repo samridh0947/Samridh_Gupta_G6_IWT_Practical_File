@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:0;line-height:1.6}
+    .skip{position:absolute;left:-999px}
+    .skip:focus{left:10px;top:10px;background:#ff0;padding:6px;z-index:9}
+    nav{background:#1a3c8c;padding:12px 24px}
+    nav a{color:#fff;margin-right:18px}
+    a:focus,button:focus,input:focus,select:focus{outline:3px solid #ff9800;outline-offset:2px}
+    main{padding:20px 24px;max-width:700px}
+    label{display:block;margin-top:10px;font-weight:bold}
+    input,select{padding:6px;width:100%;box-sizing:border-box}
+    img{max-width:100%;height:auto}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header><nav aria-label="Main navigation">
+    <a href="#main">Home</a><a href="#form">Register</a><a href="#help">Help</a></nav></header>
+  <main id="main">
+    <h1>Accessible Student Portal</h1>
+    <img src="assets/campus.jpg" alt="Chitkara University campus with blue sky" width="420">
+    <form id="form" aria-labelledby="ft">
+      <h2 id="ft">Contact Form</h2>
+      <label for="n">Full name (required)</label>
+      <input id="n" type="text" required aria-required="true">
+      <label for="e">Email address</label>
+      <input id="e" type="email" aria-describedby="eh">
+      <small id="eh">We will never share your email.</small>
+      <label for="c">Course</label>
+      <select id="c"><option>B.E. CSE</option><option>BCA</option></select>
+      <button type="submit">Send</button>
+    </form>
+  </main>
+</body>
+</html>

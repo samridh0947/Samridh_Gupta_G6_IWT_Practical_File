@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:20px}
+    form{max-width:480px;border:1px solid #bbb;padding:18px;border-radius:8px}
+    label{display:block;margin-top:10px;font-weight:bold}
+    input[type=text],input[type=password],select,textarea{width:100%;padding:6px;box-sizing:border-box}
+    button{margin-top:14px;padding:8px 18px}
+  </style>
+</head>
+<body>
+  <h1>Student Registration Portal</h1>
+  <form action="#" method="post">
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name">
+    <label for="pw">Password</label>
+    <input type="password" id="pw" name="pw">
+    <label>Gender</label>
+    <input type="radio" name="g" value="m"> Male
+    <input type="radio" name="g" value="f"> Female
+    <input type="radio" name="g" value="o"> Other
+    <label>Hobbies</label>
+    <input type="checkbox" name="h"> Coding
+    <input type="checkbox" name="h"> Music
+    <input type="checkbox" name="h"> Sports
+    <label for="course">Course</label>
+    <select id="course" name="course">
+      <option>B.E. CSE</option><option>B.E. ECE</option><option>BCA</option>
+    </select>
+    <label for="addr">Address</label>
+    <textarea id="addr" rows="3"></textarea>
+    <button type="submit">Register</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily News Portal</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:0;font-size:1rem}
+    header{background:#111;color:#fff;padding:2vh 4vw}
+    .grid{display:grid;grid-template-columns:1fr;gap:16px;padding:4vw}          /* mobile first */
+    .news{background:#f1f3f8;padding:1rem;border-radius:8px}
+    .news img{width:100%;border-radius:6px}
+    .hero{height:20vh;background:#1a3c8c;color:#fff;display:flex;align-items:center;justify-content:center;font-size:5vw}
+    @media (min-width:600px){ .grid{grid-template-columns:1fr 1fr} .hero{font-size:3.5vw} }     /* tablet  */
+    @media (min-width:992px){ .grid{grid-template-columns:repeat(3,1fr)} .hero{font-size:2.5vw} } /* desktop */
+  </style>
+</head>
+<body>
+  <header><h1>Daily News Portal</h1></header>
+  <div class="hero">Breaking: Campus TechFest begins today</div>
+  <div class="grid">
+    <div class="news"><img src="assets/techfest.jpg" alt=""><h3>TechFest 2026</h3><p>Students showcase projects.</p></div>
+    <div class="news"><img src="assets/seminar.jpg" alt=""><h3>Guest Seminar</h3><p>Industry expert talks on web.</p></div>
+    <div class="news"><img src="assets/sports.jpg" alt=""><h3>Sports Meet</h3><p>Annual meet starts next week.</p></div>
+    <div class="news"><img src="assets/campus.jpg" alt=""><h3>New Library</h3><p>Library opens 24x7 for students.</p></div>
+  </div>
+</body>
+</html>

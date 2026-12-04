@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration with Validation</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:20px}
+    form{max-width:440px;border:1px solid #bbb;padding:18px;border-radius:8px}
+    label{display:block;margin-top:10px;font-weight:bold}
+    input{width:100%;padding:6px;box-sizing:border-box}
+    input:invalid{border:2px solid #d33}
+    input:valid{border:2px solid #2a9d4b}
+    button{margin-top:14px;padding:8px 18px}
+  </style>
+</head>
+<body>
+  <h1>Registration (HTML5 Validation)</h1>
+  <form>
+    <label>Name (required, min 3 chars)</label>
+    <input type="text" name="name" required minlength="3" maxlength="30" value="Ss">
+    <label>Email</label>
+    <input type="email" name="email" required value="ssohm@">
+    <label>Mobile (10 digits, pattern)</label>
+    <input type="text" name="mob" required pattern="[0-9]{10}" title="Enter 10 digits" value="98765">
+    <label>Age (min 17, max 30)</label>
+    <input type="number" name="age" min="17" max="30" value="35">
+    <label>Roll No.</label>
+    <input type="text" name="roll" required value="2610990001" pattern="[0-9]{10}">
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

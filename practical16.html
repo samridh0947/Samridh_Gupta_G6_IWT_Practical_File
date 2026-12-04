@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo-classes and Pseudo-elements</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:30px;line-height:1.8}
+    a:link{color:#1a3c8c} a:visited{color:purple} a:hover{color:#fff;background:#1a3c8c}
+    button:hover{background:#2a9d4b;color:#fff}
+    input:focus{border:2px solid #ff9800;outline:none;background:#fffbe6}
+    li:first-child{font-weight:bold} li:last-child{color:#c0392b} li:nth-child(even){background:#eef}
+    .quote::before{content:"\201C";font-size:2em;color:#1a3c8c}
+    .quote::after{content:"\201D";font-size:2em;color:#1a3c8c}
+    .req::after{content:" *";color:red}
+    p::first-letter{font-size:2.4em;color:#c0392b;float:left;margin-right:6px}
+    p::first-line{font-weight:bold}
+    ::selection{background:#ffe066}
+  </style>
+</head>
+<body>
+  <h1>Pseudo-classes &amp; Pseudo-elements</h1>
+  <p>Paragraph with ::first-letter and ::first-line styling applied through CSS only.</p>
+  <a href="#">Hover over this link</a> &nbsp; <button>Hover button</button>
+  <ul><li>First item</li><li>Second item</li><li>Third item</li><li>Last item</li></ul>
+  <p class="quote">Content added with ::before and ::after</p>
+  <label class="req">Name</label> <input type="text" value="Focused input">
+</body>
+</html>

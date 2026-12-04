@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Transforms, Transitions and Animations</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:30px;background:#f3f5fb}
+    .row{display:flex;gap:30px;align-items:center;margin-bottom:30px}
+    img.t{width:200px;border-radius:10px;transition:transform .5s,box-shadow .5s}
+    img.t:hover{transform:scale(1.2) rotate(5deg);box-shadow:0 10px 20px #0005}
+    .btn{padding:12px 26px;border:0;background:#1a3c8c;color:#fff;border-radius:6px;transition:all .4s}
+    .btn:hover{background:#c0392b;transform:translateY(-6px) skewX(-8deg)}
+    .card{width:150px;height:100px;background:#fff;border-radius:10px;display:flex;align-items:center;justify-content:center;
+          box-shadow:0 2px 6px #0003;transition:transform .5s}
+    .card:hover{transform:rotateY(25deg) translateX(10px)}
+    .ball{width:60px;height:60px;border-radius:50%;background:#ff7043;animation:bounce 1.2s infinite ease-in-out}
+    .box{width:70px;height:70px;background:#26a69a;animation:spin 3s linear infinite}
+    @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-60px)}}
+    @keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+  </style>
+</head>
+<body>
+  <h1>CSS Transform / Transition / Animation</h1>
+  <div class="row"><img class="t" src="assets/techfest.jpg" alt="TechFest"><button class="btn">Hover me</button><div class="card">Card</div></div>
+  <div class="row" style="height:100px;align-items:flex-end"><div class="ball"></div><div class="box"></div></div>
+</body>
+</html>
